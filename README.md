@@ -5,7 +5,7 @@ E96 resistor values, a diagram, an ngspice check of gain and bandwidth, the expe
 
 > *"Amplify a 20 mV sensor signal to 2 V using a 5 V supply."* → non-inverting amplifier, Rf = 113 kΩ, Rg = 1.15 kΩ, gain 99.3 verified in ngspice.
 
-**Live demo:** _add your Streamlit URL here_
+**Live demo:** https://ai-circuit-designer.streamlit.app/
 
 ## Core idea: the LLM never designs the circuit
 

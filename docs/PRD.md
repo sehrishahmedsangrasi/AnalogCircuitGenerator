@@ -55,7 +55,7 @@ supplies and load; LLM explanation from computed values; netlist download; test 
 | FR-6 | ngspice netlist generated and run; simulated gain and bandwidth compared with target | MVP | Delivered (AC analysis) |
 | FR-7 | Architecture diagram drawn | MVP | Delivered |
 | FR-8 | Plain-language explanation using only computed values | MVP | Delivered |
-| FR-9 | Public deployment running the test set | MVP | Deployment link: _add URL_; test sets run locally and on the deployed app |
+| FR-9 | Public deployment running the test set | MVP | Deployment link: https://ai-circuit-designer.streamlit.app/ ; test sets run locally and on the deployed app |
 | FR-10 | Simulate-and-fix loop, up to 3 attempts, each shown | Final | Planned |
 | FR-11 | Sallen-Key second-order low-pass and high-pass filters | Final | Planned |
 | FR-12 | Op-amp table with datasheet checks; retrieval with citations | Final | Planned |
