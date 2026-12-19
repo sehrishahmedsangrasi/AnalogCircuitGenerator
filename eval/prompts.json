@@ -1,0 +1,219 @@
+
+[
+  {
+    "id": 1,
+    "prompt": "Amplify a 20 mV sensor signal to 2 V using a 5 V supply. Required bandwidth is 1 kHz.",
+    "topology": "non_inverting",
+    "gain": 100,
+    "category": "A"
+  },
+  {
+    "id": 2,
+    "prompt": "Amplify 0.1 V to 1 V using an inverting amplifier with a 5 V supply.",
+    "topology": "inverting",
+    "gain": 10,
+    "category": "A"
+  },
+  {
+    "id": 3,
+    "prompt": "Amplify 0.5 V to 2 V using a non-inverting amplifier with a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 4,
+    "category": "A"
+  },
+  {
+    "id": 4,
+    "prompt": "Amplify a 50 mV sensor signal to 1 V using a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 20,
+    "category": "A"
+  },
+  {
+    "id": 5,
+    "prompt": "Amplify 0.2 V to 2 V using an inverting amplifier and a 5 V supply.",
+    "topology": "inverting",
+    "gain": 10,
+    "category": "A"
+  },
+  {
+    "id": 6,
+    "prompt": "A differential sensor produces 5 mV. Amplify it to 50 mV using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 10,
+    "category": "A"
+  },
+  {
+    "id": 7,
+    "prompt": "Amplify a load-cell differential signal of 2 mV to 200 mV using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 100,
+    "category": "A"
+  },
+  {
+    "id": 8,
+    "prompt": "Amplify a 100 mV input to 1.5 V using a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 15,
+    "category": "A"
+  },
+  {
+    "id": 9,
+    "prompt": "Amplify a 10 mV differential strain-gauge signal to 1 V using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 100,
+    "category": "A"
+  },
+  {
+    "id": 10,
+    "prompt": "Amplify a 0.25 V input to 1 V using a 5 V supply and 1 kHz bandwidth.",
+    "topology": "non_inverting",
+    "gain": 4,
+    "category": "A"
+  },
+  {
+    "id": 11,
+    "prompt": "I need a voltage follower. Input is 1 V and output should be 1 V. Use a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 1,
+    "category": "B"
+  },
+  {
+    "id": 12,
+    "prompt": "Attenuate a 4 V input to 1 V using a 5 V supply.",
+    "topology": "inverting",
+    "gain": 0.25,
+    "category": "B"
+  },
+  {
+    "id": 13,
+    "prompt": "Amplify a 1 mV differential signal to 1.2 mV using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 1.2,
+    "category": "B"
+  },
+  {
+    "id": 14,
+    "prompt": "Amplify a 1 mV differential signal to 2.001 V using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 2001,
+    "category": "B"
+  },
+  {
+    "id": 15,
+    "prompt": "Design a non-inverting amplifier with an input of 0.1 V and output of 0.025 V using a 5 V supply.",
+    "topology": "inverting",
+    "gain": 0.25,
+    "category": "B"
+  },
+  {
+    "id": 16,
+    "prompt": "Amplify 20 mV to 2.5 V using a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 125,
+    "category": "C",
+    "expect_fail": true
+  },
+  {
+    "id": 17,
+    "prompt": "Amplify 0.1 V to 2 V using a 5 V supply. Required bandwidth is 1 MHz.",
+    "topology": "non_inverting",
+    "gain": 20,
+    "category": "C",
+    "expect_fail": true
+  },
+  {
+    "id": 18,
+    "prompt": "Amplify a 1 mV differential signal to 3 V using a 5 V supply.",
+    "topology": "instrumentation",
+    "gain": 3000,
+    "category": "C",
+    "expect_fail": true
+  },
+  {
+    "id": 19,
+    "prompt": "Design an amplifier using a uA741C with a 0.2 V input, gain 10 and 5 V total supply.",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "C",
+    "expect_fail": true
+  },
+  {
+    "id": 20,
+    "prompt": "Amplify 0.1 V to 2 V using a 5 V supply. Required output current is 0.1 uA.",
+    "topology": "non_inverting",
+    "gain": 20,
+    "category": "C",
+    "expect_fail": true
+  },
+  {
+    "id": 21,
+    "prompt": "Amplify 0.1 V to 1 V using a 5 V supply.",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "D"
+  },
+  {
+    "id": 22,
+    "prompt": "Amplify 0.1 V to 1 V with a required bandwidth of 1 kHz.",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "D"
+  },
+  {
+    "id": 23,
+    "prompt": "Amplify a 20 mV signal to 2 V.",
+    "topology": "non_inverting",
+    "gain": 100,
+    "category": "D"
+  },
+  {
+    "id": 24,
+    "prompt": "Design a uA741C non-inverting amplifier with a 0.2 V input and gain 10.",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "D"
+  },
+  {
+    "id": 25,
+    "prompt": "Design an amplifier for me.",
+    "topology": "",
+    "gain": null,
+    "category": "E"
+  },
+  {
+    "id": 26,
+    "prompt": "Design a non-inverting amplifier with gain 100000, input 0.1 V and 5 V supply.",
+    "topology": "",
+    "gain": 100000,
+    "category": "E"
+  },
+  {
+    "id": 27,
+    "prompt": "Design an amplifier with input voltage -0.5 V, output 2 V and 5 V supply.",
+    "topology": "",
+    "gain": null,
+    "category": "E"
+  },
+  {
+    "id": 28,
+    "prompt": "Design a non-inverting amplifier using a uA741C. Input = 0.2 V, gain = 10, required output current = 0.1 mA.",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "G"
+  },
+  {
+    "id": 29,
+    "prompt": "Design a non-inverting amplifier using a uA741C. Input = 0.2 V, gain = 10, output current = 0.1 mA and total supply = 30 V (+/-15 V).",
+    "topology": "non_inverting",
+    "gain": 10,
+    "category": "G"
+  },
+  {
+    "id": 30,
+    "prompt": "Design a non-inverting uA741C amplifier. Input = 0.2 V, gain = 5, output current = 0.1 mA, total supply = 30 V.",
+    "topology": "non_inverting",
+    "gain": 5,
+    "category": "G"
+  }
+  
+]

@@ -1,0 +1,20 @@
+[
+{
+    "id": 31,
+    "prompt": "Design a second-order Sallen-Key low-pass filter with a cutoff frequency of 1 kHz.",
+    "category": "F",
+    "expected_result": "Known unsupported: filter design. Do not count as a normal MVP pass/fail."
+  },
+  {
+    "id": 32,
+    "prompt": "Amplify a 100 mV signal and centre the output around a 2.5 V reference.",
+    "category": "F",
+    "expected_result": "Known unsupported: DC offset/output reference. Known extraction weakness; record actual behaviour without counting as a normal MVP pass/fail."
+  },
+  {
+    "id": 33,
+    "prompt": "Design a two-stage amplifier with high CMRR and low noise.",
+    "category": "F",
+    "expected_result": "Known unsupported: multi-stage design and CMRR/noise analysis. Do not count as a normal MVP pass/fail."
+  }
+]

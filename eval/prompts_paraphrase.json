@@ -1,0 +1,14 @@
+[
+ {"id": 101, "prompt": "Amplify a 20 mV sensor signal to 2 V using a 5 V supply. Required bandwidth is 1 kHz.", "topology": "non_inverting", "gain": 100, "category": "H"},
+ {"id": 102, "prompt": "I have a sensor that outputs 20 mV and I need 2 V at the output. Supply is 5 V and I need 1 kHz bandwidth.", "topology": "non_inverting", "gain": 100, "category": "H"},
+ {"id": 103, "prompt": "Need a gain of 100 for a 20 mV signal, 5 V supply, 1 kHz.", "topology": "non_inverting", "gain": 100, "category": "H"},
+ {"id": 104, "prompt": "Amplify 0.1 V to 1 V using an inverting amplifier with a 5 V supply.", "topology": "inverting", "gain": 10, "category": "H"},
+ {"id": 105, "prompt": "Use an inverting op-amp stage to turn 100 mV into 1 V from a 5 V supply.", "topology": "inverting", "gain": 10, "category": "H"},
+ {"id": 106, "prompt": "Inverting amplifier, input 0.1 V, output 1 V, 5 V supply.", "topology": "inverting", "gain": 10, "category": "H"},
+ {"id": 107, "prompt": "Amplify a 10 mV differential strain-gauge signal to 1 V using a 5 V supply.", "topology": "instrumentation", "gain": 100, "category": "H"},
+ {"id": 108, "prompt": "My strain gauge bridge gives 10 mV differential; I need 1 V out on a 5 V supply.", "topology": "instrumentation", "gain": 100, "category": "H"},
+ {"id": 109, "prompt": "Instrumentation amplifier for a bridge: 10 mV in, 1 V out, 5 V supply.", "topology": "instrumentation", "gain": 100, "category": "H"},
+ {"id": 110, "prompt": "Attenuate a 4 V input to 1 V using a 5 V supply.", "topology": "inverting", "gain": 0.25, "category": "H"},
+ {"id": 111, "prompt": "Scale a 4 V signal down to 1 V with a 5 V supply.", "topology": "inverting", "gain": 0.25, "category": "H"},
+ {"id": 112, "prompt": "I need a gain of 0.25 for a 4 V signal, 5 V supply.", "topology": "inverting", "gain": 0.25, "category": "H"}
+]
